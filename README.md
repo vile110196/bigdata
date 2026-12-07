@@ -2,6 +2,9 @@
 
 Đồ án cuối kỳ môn Big Data sử dụng mô tả phim và lịch sử đánh giá để xây dựng hệ thống gợi ý. Repo này chứa mã nguồn notebook và hướng dẫn chạy. Dữ liệu được đọc từ thư mục `Dataset/` đặt cùng cấp với các notebook.
 
+
+Lưu ý: thư mục `Dataset/` và các CSV cần có trên máy chạy notebook; dữ liệu chưa được đưa vào repository. Notebook 04 được commit ở dạng source-only, không kèm output/cache có thể chứa đường dẫn máy cục bộ. Chạy **Run All** để tạo lại bảng kết quả và biểu đồ.
+
 ## Thứ tự mở notebook
 
 Mở theo thứ tự **01 → 02 → 03 → 04** để theo dõi từ gợi ý theo nội dung đến gợi ý cá nhân hóa. Mỗi notebook chạy độc lập và đọc trực tiếp dữ liệu trong thư mục `Dataset/`.
